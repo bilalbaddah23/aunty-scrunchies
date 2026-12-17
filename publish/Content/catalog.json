@@ -1,50 +1,122 @@
 {
   "brand": "Aunty Scrunchies",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=aunty-scrunchies",
+  "category": "Hair accessories",
+  "tagline": "Tie it your way",
+  "intro": "Pick a print for your ponytail. Start with black florals, then try a bright polka dot.",
+  "about": "Aunty Scrunchies offers hair bands, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/hair-band-flora-black-pcs-aunty-scrunchies.webp",
+  "story": "/images/hair-band-secret-garden-silky-pcs-aunty-scrunchies.webp",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Hair Band Flora Black (pcs) \u2013 Aunty Scrunchies",
-      "url": "https://madebynaturelb.com/shop/hair-band-flora-black-pcs-aunty-scrunchies/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/08/Hair-Band-Flora-Black-pcs-Aunty-Scrunchies.webp",
-      "price": "5.50",
-      "file": "hair-band-flora-black-pcs-aunty-scrunchies.webp"
+      "id": "hair-band-flora-black-pcs",
+      "name": "Hair Band Flora Black (pcs)",
+      "collection": "Hair bands",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hair Band Flora Black (pcs), from Aunty Scrunchies. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/hair-band-flora-black-pcs-aunty-scrunchies.webp"
+      ],
+      "source": "https://madebynaturelb.com/shop/hair-band-flora-black-pcs-aunty-scrunchies/"
     },
     {
-      "title": "Hair Band Silky Secret Garden (pcs) \u2013 Aunty Scrunchies",
-      "url": "https://madebynaturelb.com/shop/hair-band-secret-garden-silky-pcs-aunty-scrunchies/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/08/Hair-Band-Silky-Secret-Garden-pcs-Aunty-Scrunchies.webp",
-      "price": "9.00",
-      "file": "hair-band-secret-garden-silky-pcs-aunty-scrunchies.webp"
+      "id": "hair-band-silky-secret-garden-pcs",
+      "name": "Hair Band Silky Secret Garden (pcs)",
+      "collection": "Hair bands",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hair Band Silky Secret Garden (pcs), from Aunty Scrunchies. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 9.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/hair-band-secret-garden-silky-pcs-aunty-scrunchies.webp"
+      ],
+      "source": "https://madebynaturelb.com/shop/hair-band-secret-garden-silky-pcs-aunty-scrunchies/"
     },
     {
-      "title": "Hair Band Dotty Green (pcs) \u2013 Aunty Scrunchies",
-      "url": "https://madebynaturelb.com/shop/hair-band-dotty-green-pcs-aunty-scrunchies/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/11/Hair-Band-Dotty-Green-pcs-Aunty-Scrunchies.webp",
-      "price": "5.50",
-      "file": "hair-band-dotty-green-pcs-aunty-scrunchies.webp"
+      "id": "hair-band-dotty-green-pcs",
+      "name": "Hair Band Dotty Green (pcs)",
+      "collection": "Hair bands",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hair Band Dotty Green (pcs), from Aunty Scrunchies. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/hair-band-dotty-green-pcs-aunty-scrunchies.webp"
+      ],
+      "source": "https://madebynaturelb.com/shop/hair-band-dotty-green-pcs-aunty-scrunchies/"
     },
     {
-      "title": "Hair Band Dotty Red (pcs) \u2013 Aunty Scrunchies",
-      "url": "https://madebynaturelb.com/shop/hair-band-dotty-red-pcs-aunty-scrunchies/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/11/Hair-Band-Dotty-Red-pcs-Aunty-Scrunchies.webp",
-      "price": "5.50",
-      "file": "hair-band-dotty-red-pcs-aunty-scrunchies.webp"
+      "id": "hair-band-dotty-red-pcs",
+      "name": "Hair Band Dotty Red (pcs)",
+      "collection": "Hair bands",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hair Band Dotty Red (pcs), from Aunty Scrunchies. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/hair-band-dotty-red-pcs-aunty-scrunchies.webp"
+      ],
+      "source": "https://madebynaturelb.com/shop/hair-band-dotty-red-pcs-aunty-scrunchies/"
     },
     {
-      "title": "Hair Band Shine On Rose (pcs) \u2013 Aunty Scrunchies",
-      "url": "https://madebynaturelb.com/shop/hair-band-shine-on-rose-pcs-aunty-scrunchies/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/11/Hair-Band-Shine-On-Rose-pcs-Aunty-Scrunchies.webp",
-      "price": "5.00",
-      "file": "hair-band-shine-on-rose-pcs-aunty-scrunchies.webp"
+      "id": "hair-band-shine-on-rose-pcs",
+      "name": "Hair Band Shine On Rose (pcs)",
+      "collection": "Hair bands",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hair Band Shine On Rose (pcs), from Aunty Scrunchies. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/hair-band-shine-on-rose-pcs-aunty-scrunchies.webp"
+      ],
+      "source": "https://madebynaturelb.com/shop/hair-band-shine-on-rose-pcs-aunty-scrunchies/"
     },
     {
-      "title": "Hair Band Two Faced (pcs) \u2013 Aunty Scrunchies",
-      "url": "https://madebynaturelb.com/shop/hair-band-two-faced-pcs-aunty-scrunchies/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/AuntyScrunchies_TwoFaced_Blue_LightBlues.jpg",
-      "price": "5.50",
-      "file": "hair-band-two-faced-pcs-aunty-scrunchies.jpg"
+      "id": "hair-band-two-faced-pcs",
+      "name": "Hair Band Two Faced (pcs)",
+      "collection": "Hair bands",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hair Band Two Faced (pcs), from Aunty Scrunchies. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 5.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/hair-band-two-faced-pcs-aunty-scrunchies.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/hair-band-two-faced-pcs-aunty-scrunchies/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=aunty-scrunchies"
+  "services": [],
+  "branches": []
 }
